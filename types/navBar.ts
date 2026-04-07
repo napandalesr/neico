@@ -1,0 +1,1 @@
+export type Screen = 'login' | 'descubrir' | 'matches' | 'grupos' | 'perfil' | 'plan';
